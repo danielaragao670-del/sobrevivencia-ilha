@@ -1,1 +1,0 @@
-# sobrevivencia-ilha
